@@ -1,0 +1,45 @@
+# ================================
+# Datasets (UCI Repository via Kaggle)
+# ================================
+datasets:
+  - name: breast_cancer
+    path: data/sample.csv
+    target_column: diagnosis
+
+  - name: wine_quality
+    path: data/wine_quality.csv
+    target_column: quality
+
+# ================================
+# Feature Engineering Configuration
+# ================================
+feature_engineering:
+  polynomial_degree: 2
+  binning_bins: 5
+  featuretools_max_depth: 1
+  top_k_features: 30
+
+# ================================
+# Models to Compare
+# ================================
+models:
+  - name: logistic_regression
+
+  - name: random_forest
+    n_estimators: 100
+
+  - name: gradient_boosting
+
+# ================================
+# Model Selection Strategy
+# ================================
+model_selection:
+  metric: roc_auc
+
+# ================================
+# Evaluation Configuration
+# ================================
+evaluation:
+  test_size: 0.2
+  cv_folds: 5
+  random_state: 42

@@ -1,0 +1,125 @@
+[
+  {
+    "timestamp": "2025-12-27T17:59:55.467873",
+    "model": "logistic_regression",
+    "config": {
+      "data": {
+        "path": "data/sample.csv",
+        "target_column": "diagnosis"
+      },
+      "feature_engineering": {
+        "polynomial_degree": 2,
+        "binning_bins": 5,
+        "featuretools_max_depth": 1,
+        "top_k_features": 30
+      },
+      "models": [
+        {
+          "name": "logistic_regression"
+        },
+        {
+          "name": "random_forest",
+          "n_estimators": 100
+        },
+        {
+          "name": "gradient_boosting"
+        }
+      ],
+      "model_selection": {
+        "metric": "roc_auc"
+      },
+      "evaluation": {
+        "test_size": 0.2,
+        "cv_folds": 5,
+        "random_state": 42
+      }
+    },
+    "metrics": {
+      "accuracy": 0.9736842105263158,
+      "f1_score": 0.963855421686747,
+      "roc_auc": 0.9986772486772487
+    }
+  },
+  {
+    "timestamp": "2025-12-27T17:59:58.479975",
+    "model": "random_forest",
+    "config": {
+      "data": {
+        "path": "data/sample.csv",
+        "target_column": "diagnosis"
+      },
+      "feature_engineering": {
+        "polynomial_degree": 2,
+        "binning_bins": 5,
+        "featuretools_max_depth": 1,
+        "top_k_features": 30
+      },
+      "models": [
+        {
+          "name": "logistic_regression"
+        },
+        {
+          "name": "random_forest",
+          "n_estimators": 100
+        },
+        {
+          "name": "gradient_boosting"
+        }
+      ],
+      "model_selection": {
+        "metric": "roc_auc"
+      },
+      "evaluation": {
+        "test_size": 0.2,
+        "cv_folds": 5,
+        "random_state": 42
+      }
+    },
+    "metrics": {
+      "accuracy": 0.9736842105263158,
+      "f1_score": 0.9629629629629629,
+      "roc_auc": 0.9986772486772487
+    }
+  },
+  {
+    "timestamp": "2025-12-27T18:00:01.451830",
+    "model": "gradient_boosting",
+    "config": {
+      "data": {
+        "path": "data/sample.csv",
+        "target_column": "diagnosis"
+      },
+      "feature_engineering": {
+        "polynomial_degree": 2,
+        "binning_bins": 5,
+        "featuretools_max_depth": 1,
+        "top_k_features": 30
+      },
+      "models": [
+        {
+          "name": "logistic_regression"
+        },
+        {
+          "name": "random_forest",
+          "n_estimators": 100
+        },
+        {
+          "name": "gradient_boosting"
+        }
+      ],
+      "model_selection": {
+        "metric": "roc_auc"
+      },
+      "evaluation": {
+        "test_size": 0.2,
+        "cv_folds": 5,
+        "random_state": 42
+      }
+    },
+    "metrics": {
+      "accuracy": 0.9736842105263158,
+      "f1_score": 0.9629629629629629,
+      "roc_auc": 0.996031746031746
+    }
+  }
+]
